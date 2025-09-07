@@ -1,10 +1,21 @@
-## Doctor Dok
+## Doctor Dok - Custom Edition
 
 <p align="center">
     <img src="readme-assets/top-header.png" />
 </p>
 
 **1 Password + AI for Health**
+
+> **Custom Fork**: This is a customized version of the original [Doctor Dok](https://github.com/Doctor-One/doctor-dok) project, adapted for specific requirements and enhancements.
+
+## Custom Modifications
+
+This fork includes the following customizations:
+- Updated project configuration for local development
+- Enhanced environment setup
+- Custom project metadata and branding
+
+## Original Project
 
 **Convert all your Blood Tests, MRI Scans, TK Scans, After Visit reports, Hospital Admission Reports to JSON, safely store in the cloud and discuss, annotate, translate it with AI.**
 
