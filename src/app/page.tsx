@@ -1,5 +1,6 @@
 'use client'
-import TopHeader from "@/components/top-header";
+import ModernDashboard from "@/components/modern-dashboard";
+// import TopHeader from "@/components/top-header";
 // import { ChatContextProvider } from "@/contexts/chat-context";
 import { ConfigContextProvider } from "@/contexts/config-context";
 import {  DatabaseContextProvider } from "@/contexts/db-context";
@@ -8,7 +9,7 @@ import { FolderContextProvider } from "@/contexts/folder-context";
 import AuthorizationGuard from "@/components/authorization-guard";
 import { RecordContextProvider } from "@/contexts/record-context";
 import { ChatContextProvider } from "@/contexts/chat-context";
-import RecordsWrapper from "@/components/records-wrapper";
+// import RecordsWrapper from "@/components/records-wrapper";
 import { KeyContextProvider } from "@/contexts/key-context";
 import { AuditContext, AuditContextProvider } from "@/contexts/audit-context";
 import { TermsContext, TermsContextProvider } from "@/contexts/terms-context";
@@ -37,10 +38,9 @@ export default function FolderPad() {
                   <FolderContextProvider>
                     <RecordContextProvider>
                       <KeyContextProvider>
-                        <div className="flex flex-col min-h-[100svh]">
-                          <TopHeader />
+                        <div className="min-h-screen bg-slate-50 dark:bg-slate-950">
+                          <ModernDashboard />
                           <TermsPopup />
-                          <RecordsWrapper />
                           <CookieConsentBannerComponent />
                           <RecordLinkHandler />
                         </div>
